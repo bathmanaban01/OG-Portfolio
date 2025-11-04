@@ -1,0 +1,53 @@
+.Navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 120px;
+
+}
+.Nav-manu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 60px;
+    font-size: 20px;
+}
+.nav-conect{
+    padding: 20px 40px;
+    border-radius: 50px;
+    background: linear-gradient(to right, #124ba1 20%, #00ed9e );
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.nav-conect:hover{
+    transform: scale(1.05);
+
+}
+.Nav-manu li{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background : wheat;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    margin-left: start;
+}
+
+.Nav-manu li img:hover{
+    display: flex;
+    margin: auto;
+    
+}
+.anchor-link{
+    text-decoration: none;
+    color: white;
+}

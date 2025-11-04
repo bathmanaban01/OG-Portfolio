@@ -1,0 +1,113 @@
+.Contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 80px 170px;
+    
+}
+.contect-titele{
+    position: relative;
+}
+.contect-titele h1{
+    padding:0px 30px ;
+    font-size: 80px;
+    font-weight: 600;   
+}
+.contect-titele img{
+    position: relative;
+    bottom: 90px;
+    left: 165px;
+    z-index: -1;
+    width: 300px;
+    
+}
+.contect-section{
+   display: flex;
+   gap: 150px;
+
+}
+.contect-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.contect-left h1{
+   
+    font-size: 65px;
+    font-weight: 600;
+    background: linear-gradient(to right, #1752ac , #00ed9e 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+.contect-left p{
+    max-width: 550px;
+    color: #d8d8d8;
+    font-size: 20px;
+    line-height: 35px;
+}
+.contect-detelis{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #d8d8d8;
+    font-size: 22px;
+}
+.contect-deteil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+.contect-right{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+
+}
+.contect-right label{
+    color:#d8d8d8 ;
+    font-size: 22px;
+    font-weight: 500;
+}
+.contect-right input{
+    border: none;
+    width: 700px;
+    height: 78px;
+    padding-left:20px ;
+    border-radius: 4px;
+    background: #323232;
+    color: #a0a0a0;
+    font-family: Outfit;
+    font-size: 20px;
+}
+.contect-right textarea{
+    width: 600px; 
+    border: none;
+    padding: 25px;
+    border-radius: 4px;
+    background: #323232;
+    color: #a0a0a0;
+    font-family: Outfit;
+    font-size: 20px;
+}
+.contect-submit{
+    border: none;
+    color: white;
+    border-radius: 50px;
+    background: linear-gradient(to right, #124ba1 20%, #00ed9e );
+    font-size: 22px;
+    padding: 20px 60px;
+    margin-bottom: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+.contect-submit:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
